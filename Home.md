@@ -1,1 +1,1 @@
-[Click here for the explaination](https://github.com/ben221199/PerseusAPI/blob/master/README.md)
+[Click here for the Documentation](https://github.com/ben221199/PerseusAPI/blob/master/Documentation.md)
